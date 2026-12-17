@@ -2,7 +2,7 @@
 
 CKI helps reviewers trace a finding back to its evidence, record what remains open, and carry the work forward when new material arrives. MOZI-TEMP is the product that brings this workflow into a single installation.
 
-[Try the inspection workflow](TRY_IT.md) · [Read the method](contract/TASK_EVIDENCE_PACKET.md) · [Run the source example](TRY_IT.md#run-the-cki-source-example)
+[Download the macOS preview](https://github.com/infopg/cki-task-evidence-packet/releases/tag/v0.1.0-preview.1) · [Try the inspection workflow](TRY_IT.md) · [Read the method](contract/TASK_EVIDENCE_PACKET.md) · [Run the source example](TRY_IT.md#run-the-cki-source-example)
 
 ## Two cases
 

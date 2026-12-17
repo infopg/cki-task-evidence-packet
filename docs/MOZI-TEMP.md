@@ -1,12 +1,9 @@
 # MOZI-TEMP product preview
 
-MOZI-TEMP applies the evidence workflow in a single product entry point. The distribution design puts the application and the runtime components it needs into one complete download per verified platform. Each product version carries its own installation instructions, support information, checksum, and applicable third-party notices.
+[Download the Apple silicon macOS preview](https://github.com/infopg/cki-task-evidence-packet/releases/tag/v0.1.0-preview.1).
 
-## Workflow demonstrated
+The self-contained preview includes its runtime, interpreter, synthetic inspection records, and evidence-packet checker. Extract the archive and run the two commands shown on the release page. The first creates a packet with a disputed reading. The second resumes the same work in a new process, applies the synthetic correction, and preserves the initial packet.
 
-1. Extract the complete local preview and launch it from a clean working directory.
-2. Generate the first evidence packet from the synthetic inspection.
-3. Exit the process, add the signed correction, and resume the same work from a new process.
-4. Review the corrected packet and the preserved first version.
+The inspection uses fictional records and a deterministic local provider that returns the supplied sample responses. This preview demonstrates the inspection workflow and session continuation. It provides a fixed example with its accompanying source and license notices.
 
-A local Apple silicon macOS preview exercised this sequence on 3 December 2026 with a deterministic provider. The evidence applies to that build, host, and synthetic input. Product package availability follows release-build verification.
+The archive was tested on Apple silicon macOS 27.3 from a fresh extraction with isolated configuration. The release page provides a SHA-256 checksum, installation instructions, and its scope.
