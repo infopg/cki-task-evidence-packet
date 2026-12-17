@@ -1,21 +1,20 @@
-# 试用任务证据包
+# Try the evidence workflow
 
-这个手工练习使用虚构的 EQ-17 检验记录。准备一份 [空白模板](templates/task-packet.md)，打开 [合成输入](examples/inspection-review/input.md)。有 Markdown 编辑器或普通文本编辑器即可完成。
+Start with the fictional inspection to see how a claim changes when stronger evidence arrives. A second exercise lets you try the same method with five rows of synthetic readings.
 
-## 1. 记录最初的冲突
+## Walk through the inspection review
 
-先用 A、B、C 三份材料，把任务范围写为核对检验数值、独立质量核验与发布授权。对照 A-03 的 1.8 MΩ 和 B-02 的 1.6 MΩ，记录两处引用及 B 的工作记录身份，将数值标记为冲突待解。查看 A-04 和 C-02，把独立核验和发布批准分别记为待核实。
+1. Read the initial records in the [fictional inspection input](examples/inspection-review/input.md). Write down the two readings and cite A-03 and B-02.
+2. Compare your first assessment with the initial packet in the [completed example](examples/inspection-review/packet.md). Record which decisions still need review.
+3. Add the signed correction from the second half of the input. Update the finding to 1.6 MΩ, cite D-02, and keep the initial packet available.
+4. Compare your revision with the revised packet. Independent quality verification and release approval still require their respective reviewers.
 
-## 2. 收到正式更正后更新判断
+## Try the method in a spreadsheet
 
-加入 D，引用 D-02 和 D-03，把当前数值更新为正式更正的 1.6 MΩ。在修订历史保留 A-03、B-02 和原有冲突。独立核验签字及发布授权仍需由相应责任人确认。
+Open the [synthetic readings for Organization B](examples/readings/synthetic-readings.csv). Review the mean at each endpoint and determine whether all five rows describe one observation site.
 
-## 3. 用填充示例复核
+- Cite the first and last rows. They record 390.20 ppm and 396.00 ppm, a difference of 5.80 ppm.
+- Record the two station labels. A claim about a continuous trend at one site requires a comparable series and supporting measurement information.
+- Suppose the Year 5 row is corrected to 395.80 ppm. Cite that correction, record the revised difference of 5.60 ppm, and preserve the earlier result.
 
-打开 [填充示例](examples/inspection-review/packet.md)，检查自己的记录是否满足以下条件。
-
-- 每个关键判断都有可定位的材料编号。
-- 原数值冲突、正式更正和当前判断都可以追溯。
-- 数值更正、独立质量核验和发布批准各有对应状态。
-
-还可以用同一模板记录一次需要查证与交接的任务。用 `[未证实]` 标出缺证结论，并写清由谁补证。 [任务证据包方法说明](contract/TASK_EVIDENCE_PACKET.md)
+Use the [blank packet](templates/task-packet.md) to record the task, sources, findings, revision, and handoff.

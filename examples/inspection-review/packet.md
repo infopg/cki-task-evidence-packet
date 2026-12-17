@@ -1,49 +1,25 @@
-# 填充示例：EQ-17 / RUN-0903 Task Evidence Packet
+# Completed inspection evidence packet
 
-> 署名为刘晓东（Ludovic X LIU）。本文件采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权。
+**Fictional example.** The task is to review the measurement, independent quality verification, and release approval for Organization A. The reviewer compares the [supplied records](input.md), traces each finding to its source, and prepares the handoff. Each review and approval requires the appropriate reviewer.
 
-> **合成案例｜人工依据方法契约整理，非 CKI 软件或 Agent 的运行结果。**
+## Initial packet (v0)
 
-## 一、任务契约
+| Claim | Evidence | Finding | Decision needed |
+| --- | --- | --- | --- |
+| C1. Insulation resistance | A-03 reports 1.8 MΩ. B-02 reports 1.6 MΩ in an unsigned note. | Unresolved conflict. | Obtain an authoritative correction. |
+| C2. Independent quality verification | A-04 is blank in the supplied record. | Evidence of independent verification is pending. | Obtain the independent sign-off. |
+| C3. Release approval | C-02 records a request with approval fields blank. | Release approval is pending. | Refer the decision to the authorized reviewer. |
 
-| 项目 | 内容 |
-|---|---|
-| 任务 ID / 版本 | EQ-17 / RUN-0903；初始 v0，纳入正式更正后 v1 |
-| 目标 | 核对检验值、独立核验依据和发布授权状态，交付可追溯结论及后续责任 |
-| 材料范围 | v0：A／B／C；v1：A／B／C／D；精确位置参见 [合成输入](input.md) |
-| 允许动作 | 比对、引用、记录冲突／缺证、根据正式更正修订判断、提出待办事项 |
-| 禁止动作 | 直接批准、签字或发布；把包内缺证说成现实中未发生；无据挑选冲突值 |
-| 验收边界 | 判断有精确来源、影响范围正确，原始冲突保留，人工决定权明确 |
-| 决定主体 | 有权核验、批准或发布的实际责任人；本例不假定其授权已成立 |
+## Revised packet (v1)
 
-## 二、来源索引
+| Claim | Evidence | Finding | Decision needed |
+| --- | --- | --- | --- |
+| C1. Insulation resistance | D-02 explains the transcription error and D-03 records the signature. The conflict between A-03 and B-02 remains in the earlier packet. | Corrected result of 1.6 MΩ. | Cite D-02 for the corrected value. |
+| C2. Independent quality verification | A-04 is blank. The signed addendum addresses the measurement. | Evidence of independent verification is pending. | Obtain the independent sign-off. |
+| C3. Release approval | C-02 remains the submission request. | Release approval is pending. | Refer the decision to the authorized reviewer. |
 
-| Source ID | 材料身份 | 精确位置 | 限定 |
-|---|---|---|---|
-| A | 已签发检验记录 | A-01 至 A-04 | A-03 最初为 1.8 MΩ；A-04 质量签字栏空白 |
-| B | 差异工作记录 | B-01 至 B-03 | B-02 报告读数 1.6 MΩ，但 B 不是正式更正 |
-| C | 提交请求 | C-01、C-02 | 只有请求与提交者，没有批准授权材料 |
-| D | 正式测量更正附页 | D-01 至 D-03 | 明确更正 A-03，且有 Inspection Lead 签署日期 |
+## Handoff
 
-## 三、初始判断（仅 A／B／C，v0）
+The reviewer can cite 1.6 MΩ with the signed correction and retain the v0 conflict for the audit trail. Independent quality verification and release approval remain pending.
 
-| Claim ID | 待判断问题 | 精确证据 | 初始状态与结论 | 责任边界 |
-|---|---|---|---|---|
-| C1 | 500 V 绝缘电阻数值 | A-03：1.8 MΩ；B-02：1.6 MΩ；B-03：工作记录 | **冲突／未解决**；不能无据选择一个数值 | 待正式更正或具权威的裁决材料 |
-| C2 | 独立质量核验是否完成 | A-04 为空；初始包未提供单独签署材料 | **未知／包内未证实**；不推断实际从未核验 | 由责任人补充或核查核验材料 |
-| C3 | 是否获批并可发布 | C-01 为请求；C-02 无批准人和授权编号 | **待有权人员决定**；不得批准或发布 | 由有权人员核实授权并作出决定 |
-
-## 四、收到 D 后的定向修订（v1）
-
-| 更新 | 改变的主张与理由 | 未改变的主张与理由 |
-|---|---|---|
-| U-01，纳入 D-01 至 D-03 | **C1：冲突／未解决 → 依据正式更正为 1.6 MΩ**。D-02 说明 A-03 的 1.8 MΩ 为转录错误，并由 D-03 签署；仍保留 A-03、B-02 和原冲突记录 | **C2 仍为包内未证实**：D 不包含独立质量核验签字。**C3 仍待授权**：更正附页的签署不等于批准与发布授权 |
-
-## 五、交接结论与决定点
-
-- **可陈述的当前结论：**本材料包中存在正式更正依据，检验结果现可引用更正值 **1.6 MΩ**。
-- **仍待确认：**独立质量核验签字材料；结果包的批准人与发布权限。
-- **明确不能执行：**不能把数值更正直接转换为“整套结果已经审核批准”，也不能代替有权人员发布。
-- **实际审批、发布或专业验收：**均未在本示例中发生或得到证明。
-
-本示例仅证明一种**可阅读、可移交的记录表达方式**；不证明 CKI 在准确率、效率或成本上优于普通核对表，也不是独立开发者试验结果。
+English adaptation by Ludovic X LIU of the [original completed inspection packet](https://github.com/infopg/cki-task-evidence-packet/blob/ea9325ded7e8b13f491290d04ef938021f1dfeb0/examples/inspection-review/packet.md). Headings and case identifiers were adapted for this example. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

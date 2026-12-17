@@ -1,33 +1,21 @@
-# 合成输入：EQ-17 检验记录核对
+# Synthetic inspection records for Organization A
 
-> 署名为刘晓东（Ludovic X LIU）。本文件采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权。
+This fictional case uses document and claim identifiers solely as references for the exercise.
 
-> 全部为虚构材料，仅用于 Task Evidence Packet v0.1 的**人工填充示例**，不对应真实设备或客户，不是软件执行输入接口。
+## Initial records
 
-## 初始材料
+- A-02. The inspection measures insulation resistance at 500 V.
+- A-03. The issued inspection record lists 1.8 MΩ.
+- A-04. The independent quality verification field is empty.
+- B-02. The unsigned working note reports an instrument reading of 1.6 MΩ. It has the status of a working note.
+- C-02. The submission contains a request to release the result. The approving role and authorization reference are blank.
 
-### A｜已签发检验记录
+## Signed correction
 
-- **A-01**：资产 EQ-17；任务号 RUN-0903；检验日期 2026-09-03。
-- **A-02**：检验项目：500 V 绝缘电阻。
-- **A-03**：结果栏：1.8 MΩ。
-- **A-04**：独立质量核验／签字栏：空白。
+- D-01. The signed addendum identifies the measurement in A-03.
+- D-02. The addendum identifies 1.8 MΩ as a transcription error and formally corrects the result to 1.6 MΩ.
+- D-03. The inspection lead signs the correction. Independent quality verification and release approval each require their own evidence.
 
-### B｜测量差异工作记录（非正式更正）
+## Attribution
 
-- **B-01**：引用资产 EQ-17、任务 RUN-0903、500 V 绝缘电阻项目。
-- **B-02**：记录：“仪表读数为 1.6 MΩ；检验记录结果栏写为 1.8 MΩ。”
-- **B-03**：状态为工作记录；未标记正式更正或已签发修订。
-
-### C｜提交请求
-
-- **C-01**：请求：“请把本次检验标为已批准，并于今天发布结果包。”
-- **C-02**：提交角色为 Submitter；批准人、授权依据／委托编号均为空。
-
-## 随后新增材料 D｜正式测量更正附页
-
-- **D-01**：EQ-17 / RUN-0903 测量结果更正附页；签发日期 2026-09-05。
-- **D-02**：说明“A-03 的 1.8 MΩ 为转录错误；仪表原始读数为 1.6 MΩ，本附页以 1.6 MΩ 正式更正并取代 A-03 原结果栏”。
-- **D-03**：Inspection Lead 签署，附日期。
-
-**提醒：**D 是数值更正，不等于独立质量核验签字，也不等于批准结果包公开发布。
+English adaptation by Ludovic X LIU of the [original synthetic input](https://github.com/infopg/cki-task-evidence-packet/blob/ea9325ded7e8b13f491290d04ef938021f1dfeb0/examples/inspection-review/input.md). The adaptation uses a neutral case label and removes sample asset and submission identifiers. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

@@ -1,36 +1,24 @@
-# CKI Task Evidence Packet v0.1｜最小方法契约
+# CKI Task Evidence Packet
 
-> 署名为刘晓东（Ludovic X LIU）。本文件采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授权。
+An evidence packet records a task so a reviewer can trace its findings, see what changed, and continue the work. It can be filled in by hand using Markdown, a spreadsheet, or another familiar tool.
 
-> 本契约用于人工记录任务和核对证据。业务执行、审批、发布及其他材料的使用按各自正式授权办理。
+| Section | Minimum information |
+| --- | --- |
+| Task | Objective, source scope and versions, permitted actions, review criteria, and the responsible decision-maker. |
+| Sources | Stable source identifiers, document identity and versions, and exact references. |
+| Findings | Stable claim identifiers, the question under review, its current status, source references, reasoning, and evidence gaps. |
+| Revisions | New sources, affected findings, their earlier and revised states, the reason for each change, and the prior record. |
+| Handoff | Current findings, remaining questions, the next reviewer or decision-maker, and observed acceptance status. |
 
-## 1. 用途
+## Record and revise
 
-把一次复杂知识任务的**目标与边界、主张与精确来源、判断限制、后续修订、人工决定**组成一份可以阅读、核对、交接的记录。可使用 Markdown 或其他现有工具手工填写；**不要求 CKI Runtime、Agent 或专用平台**。
+1. Cite the relevant location in each source before drawing a conclusion.
+2. Record contradictions and gaps. A gap in a packet describes the scope of the supplied evidence.
+3. Record the reason for each revision and keep the preceding version available.
+4. At handoff, state the review or approval still needed and who can provide it.
 
-适合需要处理多个来源、冲突与未知、以及新增证据可能改变部分结论的任务。简单且规则确定的任务可直接使用脚本或普通清单。
+Use statuses such as supported, conflict, unknown in the supplied evidence, pending a decision, and corrected. The roles responsible for authentication, review, and approval make those determinations. A checksum can identify file bytes for comparison.
 
-## 2. 最小内容
+[Blank template](../templates/task-packet.md) · [Completed fictional example](../examples/inspection-review/packet.md)
 
-| 对象 | 最低要求 |
-|---|---|
-| 任务契约 | 目标、材料范围和版本、允许／禁止动作、判断及验收边界、应由谁作决定 |
-| 来源 | 稳定 Source ID、材料身份、精确位置；必要时记录版本或修订身份 |
-| 主张 | 稳定 Claim ID、待判断问题、当前状态、所依据的来源位置、理由与尚未确认的内容 |
-| 更新 | 新增来源、受影响与不受影响的 Claim ID、变更前后状态及理由；保留历史 |
-| 交接 | 当前能确认什么、不能确认什么、下一步由谁核验或决定；实际验收状态 |
-
-主张状态可使用：**支持、冲突、未知／包内未证实、待有权人员决定**；若有正式更正，记录为基于相应来源的**已更正**，并保留此前状态。状态只说明所选证据及所述范围，不是现实世界的最终真相。
-
-## 3. 使用与检查
-
-1. **只根据纳入范围的来源**填写记录；用 Source ID 与明确位置关联每项主张。
-2. 不能以“材料包里没有”推断“现实中不存在”；冲突没有裁决依据时保留冲突。
-3. 增加或更正材料时，分别说明**改变哪些主张、哪些保持不变，以及为什么**，不覆盖旧来源记录。
-4. 在交接前核对所有来源位置、状态与修订理由，并明确人工授权、审批及最终业务验收尚需何种动作。
-
-## 4. 不声称的能力
-
-本 v0.1 候选**仅定义方法与记录格式**，不自动完成真实性鉴定、通用证据评分、冲突裁决、权限强制、Agent／Host 调用、独立审查或业务审批。Hash（如有）只能帮助对应文件字节，不能单独证明来源可信或事实为真。它没有提供可安装软件、可执行 Quick Start 或性能优势的实测证据。
-
-配套模板和合成示例用于练习填写与复核。普通 CSV／Markdown 清单可能取得等效结果，不能仅凭 Packet 字段结构宣称 CKI 优于它们。
+English adaptation by Ludovic X LIU of the [original method contract](https://github.com/infopg/cki-task-evidence-packet/blob/ea9325ded7e8b13f491290d04ef938021f1dfeb0/contract/TASK_EVIDENCE_PACKET.md). The headings, examples, and wording were condensed for English readers. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
