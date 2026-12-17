@@ -16,6 +16,10 @@ CKI explores how people and AI can work together across this entire process. Our
 
 In a fictional inspection, an original record reports **1.8 MΩ**. An unsigned note reports **1.6 MΩ**. A signed correction later confirms the second measurement.
 
+![A signed correction resolves the conflicting insulation readings in favor of 1.6 MΩ. The original evidence packet remains available. Independent verification and release approval are still pending.](docs/CKI-Inspection-Review.png)
+
+*Adapted from the [synthetic inspection records](examples/inspection-review/input.md) and [completed evidence packet](examples/inspection-review/packet.md) by Ludovic X LIU · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
+
 | Finding | Initial assessment | After the correction |
 | --- | --- | --- |
 | Insulation resistance | Conflicting evidence | Corrected to 1.6 MΩ |
