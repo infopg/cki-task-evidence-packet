@@ -2,7 +2,7 @@
 
 CKI helps reviewers trace a finding back to its evidence, record what remains open, and carry the work forward when new material arrives. MOZI-TEMP is the product that brings this workflow into a single installation.
 
-[Try the inspection workflow](TRY_IT.md) · [Read the method](contract/TASK_EVIDENCE_PACKET.md)
+[Try the inspection workflow](TRY_IT.md) · [Read the method](contract/TASK_EVIDENCE_PACKET.md) · [Run the source example](TRY_IT.md#run-the-cki-source-example)
 
 ## Two cases
 
@@ -20,3 +20,7 @@ Start with the [blank packet](templates/task-packet.md), follow the [synthetic i
 ## Product preview
 
 The [MOZI-TEMP preview notes](docs/MOZI-TEMP.md) describe the complete-installation design and the workflow demonstrated locally. The [inspection exercise](TRY_IT.md#walk-through-the-inspection-review) lets you review the initial packet, the new evidence, and the revised finding.
+
+## CKI source example
+
+The [inspection packet checker](examples/inspection-review/check_outputs.py) writes the two synthetic reference packets and checks the corresponding findings and source markers in packet files. Run the [two-step exercise](TRY_IT.md#run-the-cki-source-example) with Python. The script is released under the [MIT License](LICENSES/MIT.txt).

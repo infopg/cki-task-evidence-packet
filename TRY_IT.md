@@ -9,6 +9,20 @@ Start with the fictional inspection to see how a claim changes when stronger evi
 3. Add the signed correction from the second half of the input. Update the finding to 1.6 MΩ, cite D-02, and keep the initial packet available.
 4. Compare your revision with the revised packet. Independent quality verification and release approval still require their respective reviewers.
 
+
+## Run the CKI source example
+
+With Python 3.10 or later, run these commands from the repository root. Choose a new output directory on each run.
+
+```sh
+python3 examples/inspection-review/check_outputs.py fixture --output ./inspection-demo
+python3 examples/inspection-review/check_outputs.py check ./inspection-demo/packet-v0.md ./inspection-demo/packet-v1.md
+```
+
+The first command writes the two published fixture packets. In the initial packet, the readings conflict. In the revised packet, the signed correction supports 1.6 MΩ. The checker verifies the expected claim identifiers, citation markers, and pending review statements. Use the same checker with two Markdown packets produced by another application for this case. A reviewer can then compare the actual conclusions and references with the [synthetic input](examples/inspection-review/input.md).
+
+[Example source](examples/inspection-review/check_outputs.py) · [MIT License](LICENSES/MIT.txt)
+
 ## Try the method in a spreadsheet
 
 Open the [synthetic readings for Organization B](examples/readings/synthetic-readings.csv). Review the mean at each endpoint and determine whether all five rows describe one observation site.
