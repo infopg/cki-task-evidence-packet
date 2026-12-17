@@ -10,6 +10,8 @@ AI systems can generate answers, analyze documents, write code, and use tools. P
 
 CKI explores how people and AI can work together across this entire process. Our research connects knowledge representation, collaborative reasoning, predictive thinking, controlled action, independent verification, and learning from experience.
 
+![CKI research loop from ontology to human–AI reasoning, authorized action, verification and learning. JEPA inspires research on choosing what to check next.](docs/CKI-From-Ontology-to-JEPA.png)
+
 ## What changes when new evidence arrives?
 
 In a fictional inspection, an original record reports **1.8 MΩ**. An unsigned note reports **1.6 MΩ**. A signed correction later confirms the second measurement.
@@ -23,6 +25,8 @@ In a fictional inspection, an original record reports **1.8 MΩ**. An unsigned n
 The correction resolves the measurement conflict. Independent verification and release approval still require their respective reviewers. The earlier assessment remains available so another person can see exactly why the finding changed.
 
 [Explore the inspection case](cases/inspection-review.md) · [Compare both assessments](examples/inspection-review/packet.md)
+
+![CKI technical architecture. People set goals and permissions. Evidence guides agent coordination, independent review and knowledge updates. The JEPA branch is a research direction.](docs/CKI-Technical-Architecture.png)
 
 ## Research foundations
 
