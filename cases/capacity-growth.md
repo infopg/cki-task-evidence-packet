@@ -2,6 +2,8 @@
 
 In an anonymized research review, the team checked a reported annual growth rate for installed capacity. The review matched the two capacity totals to their measurement dates, reconciled a category omitted by an earlier data selection, and carried the provisional status of the final endpoint into the derived result. Recording the stated rate and the recalculation together made the discrepancy reviewable.
 
+![Reviewers matched capacity definitions and dates. In a separate synthetic example, 100,000 MW in Year 0 rises to a provisional 160,000 MW in Year 10. The provisional compound annual growth rate is 4.81% over ten intervals. Nine intervals give 5.36% for comparison only.](../docs/CKI-Capacity-Growth.png)
+
 ## Reproduce the interval check
 
 The following worked example uses synthetic totals and dates.

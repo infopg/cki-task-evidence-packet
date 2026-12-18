@@ -71,6 +71,8 @@ A Task Evidence Packet records a task, its sources, findings, revisions, and han
 | [Capacity growth review](cases/capacity-growth.md) | An anonymized research account shows how definitions, measurement dates, and provisional data affect a conclusion. A separate synthetic calculation lets you test the effect of changing the interval count. |
 | [Inspection correction](cases/inspection-review.md) | A fictional signed correction changes one finding while leaving two decisions open. [Walk through the revision](TRY_IT.md#walk-through-the-inspection-review). |
 
+![Reviewers matched capacity definitions and dates. In a separate synthetic example, 100,000 MW in Year 0 rises to a provisional 160,000 MW in Year 10. The provisional compound annual growth rate is 4.81% over ten intervals. Nine intervals give 5.36% for comparison only.](docs/CKI-Capacity-Growth.png)
+
 ### 3. Run the Python example
 
 With Python 3.10 or later, run these commands from the repository root. Choose a fresh output directory for each run.
