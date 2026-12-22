@@ -2,7 +2,7 @@
 
 **Helping people and AI reason with knowledge, act on evidence, and learn from experience.**
 
-[Download MOZI-TEMP](https://github.com/infopg/cki-task-evidence-packet/releases/tag/v0.2.0-preview.1) · [Try the examples](TRY_IT.md) · [Explore the method](contract/TASK_EVIDENCE_PACKET.md)
+[Download MOZI-TEMP](https://github.com/infopg/cki-task-evidence-packet/releases/tag/v0.2.0-preview.2) · [Try the examples](TRY_IT.md) · [Explore the method](contract/TASK_EVIDENCE_PACKET.md)
 
 ## Why CKI?
 
@@ -90,7 +90,7 @@ The first command writes two synthetic reference packets. The second checks for 
 
 MOZI-TEMP brings selected CKI capabilities into a working application for **Apple silicon macOS**. Connect an OpenAI-compatible model endpoint, start a task with instructions and supporting material, review the response and evidence packet, and continue after a restart. You can also run a self-contained synthetic inspection with fixed responses and no model.
 
-[Download MOZI-TEMP v0.2.0 Preview and SHA-256 checksum](https://github.com/infopg/cki-task-evidence-packet/releases/tag/v0.2.0-preview.1) · [Setup, usage, and permissions](docs/MOZI-TEMP.md)
+[Download MOZI-TEMP v0.2.0 Preview 2 and SHA-256 checksum](https://github.com/infopg/cki-task-evidence-packet/releases/tag/v0.2.0-preview.2) · [Setup, usage, and permissions](docs/MOZI-TEMP.md)
 
 You supply the model service and any required credentials. Check what you may share before using a hosted service. File and command tools are off by default. If enabled, tools can run commands and modify files with your account permissions without further interactive approval. The preview is not notarized as a macOS app.
 
