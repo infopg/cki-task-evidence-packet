@@ -1,20 +1,20 @@
 # CKI — Collaborative Knowledge Infrastructure
 
-**Helping people and AI reason with knowledge, act on evidence, and learn from experience.**
+[简体中文](README.zh-CN.md) · [Try the examples](TRY_IT.md) · [Explore the method](contract/TASK_EVIDENCE_PACKET.md) · [Download MOZI-TEMP](https://github.com/infopg/cki-task-evidence-packet/releases/tag/v0.2.0-preview.2)
 
-[Download MOZI-TEMP](https://github.com/infopg/cki-task-evidence-packet/releases/tag/v0.2.0-preview.2) · [Try the examples](TRY_IT.md) · [Explore the method](contract/TASK_EVIDENCE_PACKET.md)
+**When the evidence changes, which decisions need a second look?**
 
-## Why CKI?
+CKI helps people and AI connect each finding to its sources, coordinate specialist work, and check the final result against the original goal. When a document changes, reviewers can trace its impact, revise the affected conclusions, and see who still needs to make a decision.
 
-AI systems can generate answers, analyze documents, write code, and use tools. Professional work also requires an understanding of what the evidence supports, which assumptions remain uncertain, who can authorize an action, and whether the result serves its intended purpose.
+![CKI architecture overview. Knowledge modeling, contextual reasoning and human judgment guide task orchestration, multi-agent collaboration and quality assurance.](docs/architecture/CKI-B-EN.png)
 
-CKI explores how people and AI can work together across this entire process. Our research connects knowledge representation, collaborative reasoning, predictive thinking, controlled action, independent verification, and learning from experience.
+[Interactive architecture](docs/architecture/CKI-Architecture.html) · [Technical architecture](#technical-architecture) · [Product showcase](#product-showcase) · [All diagrams in English and Chinese](docs/architecture/README.md)
 
-![CKI research loop from ontology to human–AI reasoning, authorized action, verification and learning. JEPA inspires research on choosing what to check next.](docs/CKI-From-Ontology-to-JEPA.png)
+Download the interactive HTML file and open it in a browser to explore all three views offline.
 
-## What changes when new evidence arrives?
+## One correction, three decisions
 
-In a fictional inspection, an original record reports **1.8 MΩ**. An unsigned note reports **1.6 MΩ**. A signed correction later confirms the second measurement.
+In a fictional inspection, the issued report records **1.8 MΩ**. An unsigned note says **1.6 MΩ**. A signed addendum identifies a transcription error. Which finding can the team revise?
 
 ![A signed correction resolves the conflicting insulation readings in favor of 1.6 MΩ. The original evidence packet remains available. Independent verification and release approval are still pending.](docs/CKI-Inspection-Review.png)
 
@@ -30,31 +30,22 @@ The correction resolves the measurement conflict. Independent verification and r
 
 [Explore the inspection case](cases/inspection-review.md) · [Compare both assessments](examples/inspection-review/packet.md)
 
-![CKI technical architecture. People set goals and permissions. Evidence guides agent coordination, independent review and knowledge updates. The JEPA branch is a research direction.](docs/CKI-Technical-Architecture.png)
+## Technical architecture
 
-## Research foundations
+People set the goal, define what counts as acceptable work, and decide who can act. CKI organizes knowledge, specialist tasks and review around those decisions.
 
-### Knowledge representation and ontology
+![CKI technical architecture. Human oversight guides reasoning, teamwork, delivery and feedback. Six CKI Engineering Components support the workflow.](docs/architecture/CKI-A-EN.png)
 
-Professional knowledge depends on the meaning of concepts, the relationships between objects, and the conditions under which a statement remains valid. CKI draws on ontology-based approaches to connect definitions, evidence, constraints, and decisions. When a source changes, which conclusions need to be reconsidered, and which remain valid?
+| Capability | How it works in practice |
+| --- | --- |
+| Knowledge modeling | A domain ontology links a measurement to the instrument, the record and the person who signed it. A release request and a release approval remain distinct. |
+| Multimodal capture and semantic search | Search across documents, tables and verified transcripts by meaning and keywords. Check the original passage, date and scope before citing it. |
+| Reasoning with domain experts | Compare explanations for a discrepancy. An expert can identify the record or observation that would settle it. |
+| Task orchestration and multi-agent collaboration | Separate research, calculation and review. Agents share the goal while working with the sources and tools each role needs. Reviewers can check the originals independently. |
+| Evidence tracing and targeted revisions | Trace a change to the tables, charts and conclusions that depend on it. Verify the revised figures against the source and retain the earlier version. |
+| Feedback and learning | Record why a correction worked and where it applies. A later task can test whether the same approach helps under different conditions. |
 
-### Human–AI collaborative reasoning
-
-People contribute goals, domain expertise, values, and judgment. AI can help organize information, explore alternatives, identify inconsistencies, and examine assumptions. CKI studies how these contributions can complement each other while preserving human responsibility for consequential decisions.
-
-### Predictive reasoning and action
-
-Inspired by research on [Joint Embedding Predictive Architectures (JEPA)](https://arxiv.org/abs/2301.08243), CKI explores how to retain the features of a situation that matter for the next decision. When several actions are available, what would each one reveal? Which observation would change our understanding?
-
-This is an active research direction. The public preview does not include a trained JEPA model.
-
-### Evidence, verification, and falsification
-
-A conclusion becomes easier to review when its supporting evidence, assumptions, alternatives, and limitations are visible. CKI encourages reviewers to look for observations that could distinguish competing explanations or overturn an existing judgment.
-
-### Learning from experience
-
-Knowledge becomes useful when it changes what someone does. CKI studies how previous findings, corrections, and unsuccessful attempts can inform future decisions while preserving the conditions under which those lessons apply.
+Permissions, version history, independent review, cost and quality checks follow the work across handoffs. Two questions remain under study. Can CKI identify new relationships that hold up against the source records? Can it predict which next action would best distinguish competing explanations?
 
 ## Try CKI
 
@@ -86,7 +77,13 @@ The first command writes two synthetic reference packets. The second checks for 
 
 [Exercise instructions](TRY_IT.md#run-the-cki-source-example) · [Python source](examples/inspection-review/check_outputs.py)
 
-### 4. Try MOZI-TEMP
+## Product showcase
+
+The diagram shows how CKI Engineering Components support professional work. In the MOZI-TEMP preview, each completed turn links a request, a response and an evidence packet. The next turn builds on that record.
+
+![CKI product view. Human oversight, knowledge and reasoning, teamwork and delivery, and CKI Engineering Components work together. Research directions are marked separately.](docs/architecture/CKI-C-EN.png)
+
+### Try MOZI-TEMP
 
 MOZI-TEMP brings selected CKI capabilities into a working application for **Apple silicon macOS**. Connect an OpenAI-compatible model endpoint, start a task with instructions and supporting material, review the response and evidence packet, and continue after a restart. You can also run a self-contained synthetic inspection with fixed responses and no model.
 
@@ -94,9 +91,7 @@ MOZI-TEMP brings selected CKI capabilities into a working application for **Appl
 
 You supply the model service and any required credentials. Check what you may share before using a hosted service. File and command tools are off by default. If enabled, tools can run commands and modify files with your account permissions without further interactive approval. The preview is not notarized as a macOS app.
 
-## Research and development
-
-Current work also explores adaptive multi-agent collaboration, knowledge revision and memory control, long-running task continuity, and knowledge transfer across tasks. The public materials demonstrate selected methods and capabilities. Their effectiveness across domains, models, and real-world operating conditions remains under evaluation.
+The diagrams cover the broader CKI architecture. Automated relationship discovery and decision simulation are research topics pending validation. Performance across different models and working conditions is still under evaluation.
 
 ## Licensing
 
