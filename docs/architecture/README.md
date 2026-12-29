@@ -1,10 +1,20 @@
 # CKI Architecture · CKI 技术架构
 
-[Interactive viewer · 中英文交互式架构图](CKI-Architecture.html)
+**[Explore the interactive architecture](https://infopg.github.io/cki-task-evidence-packet/architecture/CKI-Architecture.html#en-B)**　·　**[在线浏览交互式架构图](https://infopg.github.io/cki-task-evidence-packet/architecture/CKI-Architecture.html#zh-B)**
 
-Download the HTML file and open it in your browser. It works offline and starts with the overview. Switch languages, use the arrow keys to change views, or select **Full size** to inspect the details.
+Select a topic on a diagram or use the menu to explore how a team could decide whether to expand a pilot. Switch languages and use the arrow keys to change views.
 
-在 GitHub 文件页下载 HTML，用浏览器离线打开。选择“中文”，点击视图名称或按左右方向键切换，选择“原始大小”查看细节。
+点击图中模块或用菜单选择主题，了解团队如何判断一项试点能否推广。可切换中英文，也可用左右方向键切换视图。
+
+| Interactive views | 在线视图 |
+| --- | --- |
+| [B · Overview](https://infopg.github.io/cki-task-evidence-packet/architecture/CKI-Architecture.html#en-B) | [B · 架构总览](https://infopg.github.io/cki-task-evidence-packet/architecture/CKI-Architecture.html#zh-B) |
+| [A · Technical architecture](https://infopg.github.io/cki-task-evidence-packet/architecture/CKI-Architecture.html#en-A) | [A · 技术分层](https://infopg.github.io/cki-task-evidence-packet/architecture/CKI-Architecture.html#zh-A) |
+| [C · Product showcase](https://infopg.github.io/cki-task-evidence-packet/architecture/CKI-Architecture.html#en-C) | [C · 产品展示](https://infopg.github.io/cki-task-evidence-packet/architecture/CKI-Architecture.html#zh-C) |
+
+## Downloads · 下载
+
+[Offline HTML · 离线交互版](CKI-Architecture.html)
 
 | View · 视图 | English | 简体中文 |
 | --- | --- | --- |
